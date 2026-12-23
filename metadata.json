@@ -1,0 +1,6 @@
+{
+  "name": "TurboBot",
+  "description": "Assistant d'automatisation pour les tâches Instagram sur turboabonnes.com",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

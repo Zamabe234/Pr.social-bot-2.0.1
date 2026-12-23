@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">TurboBot</string>
+    <string name="accessibility_service_description">Automatise la séquence des tâches Instagram sur turboabonnes.com entre Chrome et Instagram : sélection de tâche, suivi, confirmation « suivi(e) », retour Chrome, vérification et passage à la tâche suivante.</string>
+    <string name="accessibility_service_label">TurboBot — Automate turboabonnes.com</string>
+
+    <string name="nav_dashboard">Contrôle</string>
+    <string name="nav_browser">Navigateur</string>
+    <string name="nav_logs">Journaux</string>
+    <string name="nav_settings">Réglages</string>
+
+    <string name="status_running">Automate actif</string>
+    <string name="status_idle">En pause</string>
+    <string name="service_connected">Service connecté</string>
+    <string name="service_disconnected">Service désactivé</string>
+
+    <string name="action_start">Démarrer l\'automate</string>
+    <string name="action_stop">Arrêter</string>
+    <string name="action_open_chrome">Ouvrir turboabonnes.com</string>
+    <string name="action_enable_accessibility">Activer l\'accessibilité</string>
+    <string name="action_reset_step">Réinitialiser à l\'étape 1</string>
+    <string name="action_clear_logs">Effacer les journaux</string>
+    <string name="action_restore_defaults">Rétablir les valeurs par défaut</string>
+</resources>
